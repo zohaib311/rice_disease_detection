@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Rice Leaf Disease Detector</title>
+</head>
+
+<body style="font-family: Arial; text-align: center; padding: 30px;">
+    <h1>Rice Leaf Disease Detection</h1>
+    <form action="/predict" method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required>
+        <br><br>
+        <input type="submit" value="Detect Disease">
+    </form>
+
+    {% if image_path %}
+    <h2>Uploaded Image:</h2>
+    <img src="{{ image_path }}" width="300">
+    <h3>Prediction: <strong>{{ prediction }}</strong></h3>
+    {% endif %}
+</body>
+
+</html>
