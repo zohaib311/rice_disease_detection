@@ -84,9 +84,15 @@
                     <!-- Show error message (non-image file) -->
                     {% with messages = get_flashed_messages() %}
                     {% if messages %}
+                    {% if "⚠️" in messages[0] %}
+                    <div class="alert alert-warning text-center" style="font-size:1rem; border-radius:10px;">
+                        {{ messages[0] }}
+                    </div>
+                    {% else %}
                     <div class="alert alert-danger text-center" style="font-size:1rem; border-radius:10px;">
                         {{ messages[0] }}
                     </div>
+                    {% endif %}
                     {% endif %}
                     {% endwith %}
 
@@ -283,7 +289,7 @@
             <span class="visually-hidden">Loading...</span>
         </div>
         <br>
-        <p class="text-success">Processing your image, please wait...</p>
+        <p class="text-success mx-4 mt-3">Processing your image, please wait...</p>
     </div>
 
     <script src="../static/js/script.js"></script>
