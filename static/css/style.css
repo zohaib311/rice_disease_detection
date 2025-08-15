@@ -1,0 +1,229 @@
+body {
+
+    font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+
+}
+
+.hero_section {
+    background: linear-gradient(135deg, #e0ffe7 0%, #f6f9fc 100%);
+    margin-top: 5rem;
+    justify-items: center;
+
+}
+
+.hero_section .row {
+    padding: 5rem 0rem;
+    color: #333;
+    animation: fadeIn 1.3s;
+
+}
+
+
+
+.hero_section .row ul li .badge {
+    background-color: #28a745;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero_section .row ul li .list {
+    font-size: 1.02rem;
+}
+
+.right:hover {
+    transform: scale(1.03);
+    /* transition: transform ease-in-out 0.35s; */
+    transition: ease-out 0.35s;
+}
+
+.right form .upload_box {
+    border: 2px dashed #afafaf;
+    border-radius: 16px;
+    padding: 30px 20px;
+    background: #f7fffa;
+    position: relative;
+
+}
+
+.right form .upload_box:hover {
+    border: 2px dashed #48fa8c;
+    transition: ease-in-out 0.35s;
+}
+
+
+.right form .btn_custom {
+    background: linear-gradient(90deg, #28a745 60%, #43e97b 100%);
+    color: white;
+    font-weight: 700;
+    border: none;
+    box-shadow: 0 2px 8px rgba(40, 167, 69, 0.15);
+    transition: 0.3s, transform 0.2s;
+}
+
+.right form .btn_custom:hover {
+    background: linear-gradient(90deg, #218838 60%, #28a745 100%);
+    box-shadow: 0 2px 8px rgba(40, 167, 69, 0.15);
+
+    transition: ease-in-out 0.25s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* feature cars start */
+
+
+
+.feature_section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4rem;
+}
+
+.feature-card {
+    background: #f7fffa;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px 0 rgba(40, 167, 69, 0.08);
+    transition: box-shadow 0.2s;
+    border: 1px solid rgb(218, 235, 255);
+}
+
+.feature-card:hover {
+    box-shadow: 0 8px 32px 0 rgba(40, 167, 69, 0.18);
+}
+
+.feature-icon svg {
+    display: inline-block;
+}
+
+.feature-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #28a745;
+    font-size: 1.25rem;
+}
+
+.feature-desc {
+    color: black;
+    font-size: 1.05rem;
+}
+
+
+/* feature card  end */
+
+
+/* About Section Styles */
+
+.about_disease_section {
+    background: linear-gradient(135deg, #e0ffe7 0%, #f6f9fc 100%);
+    margin-top: 4rem;
+    justify-items: center;
+}
+
+.about_disease_section .row {
+    padding: 5rem 0rem;
+    color: #333;
+}
+
+/* seperator */
+
+.about-feature-section .about-main-card {
+    background: #f7fffa;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px 0 rgba(40, 167, 69, 0.08);
+    border: 1px solid rgb(218, 235, 255);
+}
+
+.about-feature-section .about-feature-card {
+    background: #f7fffa;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px 0 rgba(40, 167, 69, 0.08);
+    border: 1px solid rgb(218, 235, 255);
+    transition: box-shadow 0.2s;
+}
+
+.about-feature-section .about-feature-card {
+    background: #f7fffa;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px 0 rgba(40, 167, 69, 0.08);
+    border: 1px solid rgb(218, 235, 255);
+    transition: box-shadow 0.2s;
+}
+
+.about-feature-section .about-feature-card:hover {
+    box-shadow: 0 8px 32px 0 rgba(40, 167, 69, 0.18);
+
+}
+
+.about-feature-section .about-feature-desc {
+    background: black;
+    font-size: 1rem;
+
+}
+
+/* About Section Styles end */
+
+
+.hero_container {
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(40, 167, 69, 0.15);
+    padding: 40px 32px 32px 32px;
+    margin-top: 30px;
+    animation: fadeIn 1s;
+}
+
+
+
+.result-box {
+    margin-top: 30px;
+    padding: 24px;
+    border-left: 8px solid #28a745;
+    background: linear-gradient(90deg, #eafaf1 80%, #d4f5e9 100%);
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(40, 167, 69, 0.08);
+    animation: fadeIn 1s;
+    text-align: start;
+}
+
+.preview-img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 18px;
+    box-shadow: 0 2px 12px rgba(40, 167, 69, 0.10);
+    transition: transform 0.2s;
+}
+
+.preview-img:hover {
+    transform: scale(1.03);
+}
+
+h2 {
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.mb-3 input[type="file"] {
+    padding: 10px;
+    border-radius: 8px;
+    background: #f6f9fc;
+    border: 1px solid #28a745;
+}

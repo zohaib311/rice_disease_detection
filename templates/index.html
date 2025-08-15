@@ -6,114 +6,178 @@
     <title>Rice Leaf Disease Detector</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            background: linear-gradient(135deg, #e0ffe7 0%, #f6f9fc 100%);
-            font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            padding-top: 40px;
-        }
-
-        .container {
-            max-width: 500px;
-            background: rgba(255, 255, 255, 0.95);
-            border-radius: 20px;
-            box-shadow: 0 8px 32px 0 rgba(40, 167, 69, 0.15);
-            padding: 40px 32px 32px 32px;
-            margin-top: 30px;
-            animation: fadeIn 1s;
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .btn-custom {
-            background: linear-gradient(90deg, #28a745 60%, #43e97b 100%);
-            color: white;
-            font-weight: 700;
-            border: none;
-            box-shadow: 0 2px 8px rgba(40, 167, 69, 0.15);
-            transition: background 0.3s, transform 0.2s;
-        }
-
-        .btn-custom:hover {
-            background: linear-gradient(90deg, #218838 60%, #28a745 100%);
-            transform: scale(1.05);
-        }
-
-        .result-box {
-            margin-top: 30px;
-            padding: 24px;
-            border-left: 8px solid #28a745;
-            background: linear-gradient(90deg, #eafaf1 80%, #d4f5e9 100%);
-            border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(40, 167, 69, 0.08);
-            animation: fadeIn 1s;
-        }
-
-        .preview-img {
-            max-width: 100%;
-            border-radius: 12px;
-            margin-top: 18px;
-            box-shadow: 0 2px 12px rgba(40, 167, 69, 0.10);
-            transition: transform 0.2s;
-        }
-
-        .preview-img:hover {
-            transform: scale(1.03);
-        }
-
-        h2 {
-            font-weight: 700;
-            letter-spacing: 1px;
-            margin-bottom: 18px;
-        }
-
-        .mb-3 input[type="file"] {
-            padding: 10px;
-            border-radius: 8px;
-            background: #f6f9fc;
-            border: 1px solid #28a745;
-        }
-    </style>
+    <link rel="stylesheet" href="../static/css/style.css">
 </head>
 
 <body>
-    <div class="container-fluid">
-        <div class="row justify-content-center align-items-center" style="min-height: 90vh; padding: 50px;">
-            <!-- Left Column: Detector UI -->
-            <div class="col-lg-5 col-md-8 mb-4">
-                <div class="container text-center">
-                    <h2 class="mb-4 text-success">🌾 Rice Leaf Disease Detector</h2>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-sm d-sm-flex navbar-light bg-white shadow-sm mb-4 fixed-top">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center w-100">
+                <a class="navbar-brand d-flex align-items-center" href="/">
+                    <!-- <img src="../static/images/logo.png" alt="Logo" width="40" height="40" class="me-2"
+                        style="border-radius:50%; box-shadow:0 2px 8px rgba(40,167,69,0.15);"> -->
+                    <span
+                        style="font-family: 'Montserrat', sans-serif; font-weight:700; color:#28a745; font-size:1.4rem;">
+                        🌾 RiceLeaf
+                        Detector</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item mx-2">
+                            <a class="nav-link btn btn-outline-success px-4" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link btn btn-success px-4 " href="#about">About</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+
+
+    <div class="container-fluid hero_section" id="home">
+        <div class="container row align-items-center justify-content-center ">
+            <!-- Left Column: Headline & Features -->
+            <div class="col-lg-6  mb-4">
+                <div class="p-4" style="background: transparent;">
+                    <h1 class="mb-3" style=" font-weight:500; font-size:2rem;">
+                        Detect Rice Leaf Diseases with Ease
+                    </h1>
+                    <p class="mb-4" style="font-size:1rem;">
+                        Upload a photo of your rice leaf and get instant AI-powered disease detection. No registration
+                        required, completely free to use.
+                    </p>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2 d-flex align-items-center">
+                            <span class="badge me-2">
+                            </span>
+                            <span class=" list text-muted">Fast and secure disease
+                                detection</span>
+                        </li>
+                        <li class="mb-2 d-flex align-items-center">
+                            <span class="badge me-2">
+                            </span>
+                            <span class=" list text-muted">No file size limitations</span>
+                        </li>
+                        <li class="mb-2 d-flex align-items-center">
+                            <span class="badge me-2">
+                            </span>
+                            <span class=" list text-muted">Drag and drop interface</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Right Column: Upload Box -->
+            <div class="col-lg-5 col-md-8 right">
+                <div class="p-5 bg-white"
+                    style="border-radius:24px; box-shadow:0 8px 32px 0 rgba(40,167,69,0.10); text-align:center;">
+
+                    <!-- Show error message (non-image file) -->
+                    {% with messages = get_flashed_messages() %}
+                    {% if messages %}
+                    <div class="alert alert-danger text-center" style="font-size:1rem; border-radius:10px;">
+                        {{ messages[0] }}
+                    </div>
+                    {% endif %}
+                    {% endwith %}
+
                     <form action="/predict" method="POST" enctype="multipart/form-data">
-                        <div class="mb-3">
-                            <input class="form-control" type="file" name="image" accept="image/*" required>
+                        <div class="mb-4">
+                            <div id="drop-area" class="upload_box">
+                                <input type="file" id="fileElem" name="image" accept="image/*" required
+                                    style="position: absolute; opacity: 0; width: 1px; height: 1px;">
+                                <label for="fileElem" style="cursor:pointer; display:block;">
+                                    <span width="48" height="48" fill="#6a93cb" class="mb-3"
+                                        style="border: #55f57a 1px solid; padding: 8px 13px; border-radius: 50%;"
+                                        viewBox="0 0 16 16">
+                                        +
+                                    </span>
+                                    <div class="mt-4" style="color:#17b83d; font-size:1.1rem;">Drop or click to</div>
+                                    <button type="button" class="btn"
+                                        style="background:#55f57a; border:none; color: black;"
+                                        onclick="document.getElementById('fileElem').click();">Select Image</button>
+                                </label>
+                            </div>
+                            <div id="preview" class="mt-4" style="border: none;"></div>
                         </div>
-                        <button type="submit" class="btn btn-custom btn-lg w-100">Detect Disease</button>
+
+                        <button type="submit" class="btn btn_custom btn-lg w-100">Detect Disease</button>
                     </form>
 
-                    {% if image_path %}
-                    <div class="result-box text-start mt-4">
+                    {% if prediction %}
+                    <div class="result-box my-3">
                         <h5 class="text-success mb-3">✅ Prediction Result:</h5>
-                        <p style="font-size:1.2rem;"><strong>{{ prediction }}</strong></p>
+                        <p style="font-size:1.1rem; color:#000000; margin:0;">
+                            {{ prediction }}
+                        </p>
                     </div>
-                    <img src="{{ image_path }}" alt="Uploaded Image" class="preview-img">
+                    <img src="{{ image_path }}" alt="Uploaded Image" class="preview-img mt-3">
                     {% endif %}
                 </div>
             </div>
-            <!-- Right Column: Introduction -->
-            <div class="col-lg-5 col-md-8">
+        </div>
+    </div>
+
+
+    <!-- Feature Cards Section -->
+    <div class="container mt-5 feature_section">
+        <div class="row justify-content-center d-flex ">
+            <div class="col-md-4 ">
+                <div class="feature-card text-center p-4 h-100">
+                    <div class="feature-icon mb-3">
+                        <svg width="40" height="40" fill="#28a745" viewBox="0 0 16 16">
+                            <path
+                                d="M8 0c-.69 0-1.37.18-2 .54C4.37.18 3.69 0 3 0 1.34 0 0 1.34 0 3c0 7.18 7.16 13 8 13s8-5.82 8-13c0-1.66-1.34-3-3-3-.69 0-1.37.18-2 .54C9.37.18 8.69 0 8 0zm0 1c.58 0 1.16.15 1.7.45l.3.17.3-.17C11.84 1.15 12.42 1 13 1c1.1 0 2 .9 2 2 0 6.63-6.36 12-7 12.72C6.36 15 0 9.63 0 3c0-1.1.9-2 2-2 .58 0 1.16.15 1.7.45l.3.17.3-.17C6.84 1.15 7.42 1 8 1z" />
+                        </svg>
+                    </div>
+                    <h5 class="feature-title mb-2">Secure</h5>
+                    <p class="feature-desc">Your images are processed locally and never stored, ensuring privacy and
+                        security.</p>
+                </div>
+            </div>
+            <div class="col-md-4 ">
+                <div class="feature-card text-center p-4 h-100">
+                    <div class="feature-icon mb-3">
+                        <svg width="40" height="40" fill="#17b83d" viewBox="0 0 16 16">
+                            <path d="M11.3 1L1 9.5h6.5L4.7 15 15 6.5H8.5L11.3 1z" />
+                        </svg>
+                    </div>
+                    <h5 class="feature-title mb-2">Fast</h5>
+                    <p class="feature-desc">Get instant AI-powered disease detection results for your rice leaf images.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4 ">
+                <div class="feature-card text-center p-4 h-100">
+                    <div class="feature-icon mb-3">
+                        <svg width="40" height="40" fill="#17b83d" viewBox="0 0 16 16">
+                            <path
+                                d="M8 1a1 1 0 0 1 1 1v1.07a5.97 5.97 0 0 1 2.36.98l.76-.76a1 1 0 0 1 1.41 1.41l-.76.76a5.97 5.97 0 0 1 .98 2.36H14a1 1 0 1 1 0 2h-1.07a5.97 5.97 0 0 1-.98 2.36l.76.76a1 1 0 0 1-1.41 1.41l-.76-.76a5.97 5.97 0 0 1-2.36.98V14a1 1 0 1 1-2 0v-1.07a5.97 5.97 0 0 1-2.36-.98l-.76.76a1 1 0 0 1-1.41-1.41l.76-.76a5.97 5.97 0 0 1-.98-2.36H2a1 1 0 1 1 0-2h1.07a5.97 5.97 0 0 1 .98-2.36l-.76-.76A1 1 0 0 1 4.7 2.29l.76.76A5.97 5.97 0 0 1 7.82 3.07V2a1 1 0 0 1 1-1zm0 3a4 4 0 1 0 0 8A4 4 0 0 0 8 4z" />
+                        </svg>
+                    </div>
+                    <h5 class="feature-title mb-2">Easy to Use</h5>
+                    <p class="feature-desc">Simple drag-and-drop interface with no complicated settings or steps.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid about_disease_section">
+        <div class=" container row justify-content-center align-items-center">
+
+            <div class="col-md-10 ">
                 <div class="p-4"
                     style="background:rgba(255,255,255,0.95); border-radius:20px; box-shadow:0 8px 32px 0 rgba(40,167,69,0.10);">
-                    <h3 class="text-success mb-3">About Rice Leaf Disease Detector</h3>
+                    <h3 class="text-success mb-3"> Rice Leaf Diseaseas</h3>
                     <p style="font-size:1.1rem;">
                         Rice is a staple food for billions worldwide, but its cultivation faces threats from various
                         leaf diseases such as <strong>Bacterial Leaf Blight</strong>, <strong>Brown Spot</strong>, and
@@ -143,6 +207,86 @@
             </div>
         </div>
     </div>
+
+
+
+
+
+    <!-- About Section Start -->
+    <div class="container my-5 about-feature-section" id="about">
+        <div class="row justify-content-center mb-4 d-flex">
+            <div class="col-md-10">
+                <div class="about-main-card p-4 shadow-sm">
+                    <div class="d-flex align-items-center mb-2">
+                        <span class="me-2" style="color:#28a745;">
+                            <svg width="28" height="28" fill="#28a745" viewBox="0 0 16 16">
+                                <path
+                                    d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm0-1A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm-.93-6.588-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 .875-.252 1.02-.797l.088-.416c.073-.34.217-.466.465-.466.288 0 .352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 .875-.252 1.02-.797l.088-.416c.073-.34.217-.466.465-.466.288 0 .352.176.288.469z" />
+                            </svg>
+                        </span>
+                        <h4 class="mb-0" style="font-family:'Montserrat',sans-serif; font-weight:600; color:#28a745;">
+                            What We Do</h4>
+                    </div>
+                    <p class="about-feature-card-desc mb-0">
+                        Rice Leaf Disease Detector is a fast, secure, and easy-to-use web application that helps farmers
+                        and researchers identify rice leaf diseases from images. Powered by AI, it provides instant
+                        results while keeping your data private and secure.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-center g-4">
+            <div class="col-md-5">
+                <div class="about-feature-card p-4 h-100 ">
+                    <div class="d-flex align-items-center mb-2">
+                        <span class="me-2">
+                            <svg width="28" height="28" fill="#28a745" viewBox="0 0 16 16">
+                                <path
+                                    d="M8 0c-.69 0-1.37.18-2 .54C4.37.18 3.69 0 3 0 1.34 0 0 1.34 0 3c0 7.18 7.16 13 8 13s8-5.82 8-13c0-1.66-1.34-3-3-3-.69 0-1.37.18-2 .54C9.37.18 8.69 0 8 0zm0 1c.58 0 1.16.15 1.7.45l.3.17.3-.17C11.84 1.15 12.42 1 13 1c1.1 0 2 .9 2 2 0 6.63-6.36 12-7 12.72C6.36 15 0 9.63 0 3c0-1.1.9-2 2-2 .58 0 1.16.15 1.7.45l.3.17.3-.17C6.84 1.15 7.42 1 8 1z" />
+                            </svg>
+                        </span>
+                        <h5 class="mb-0" style="font-family:'Montserrat',sans-serif; font-weight:600; color:#28a745;">
+                            Privacy First</h5>
+                    </div>
+                    <p class="about-feature-card-desc">
+                        Your images are never stored on our servers. All processing happens securely and privately,
+                        ensuring your data remains yours.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="about-feature-card p-4 h-100 ">
+                    <div class="d-flex align-items-center mb-2">
+                        <span class="me-2">
+                            <svg width="28" height="28" fill="#17b83d" viewBox="0 0 16 16">
+                                <path
+                                    d="M3 6V4a2 2 0 1 1 4 0v2h2V4a2 2 0 1 1 4 0v2h1a1 1 0 0 1 1 1v2H0V7a1 1 0 0 1 1-1h1zm0 1v7a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V7H3zm2-3a1 1 0 1 0-2 0v2h2V4zm6 0a1 1 0 1 0-2 0v2h2V4z" />
+                            </svg>
+                        </span>
+                        <h5 class="mb-0" style="font-family:'Montserrat',sans-serif; font-weight:600; color:#28a745;">
+                            Completely Free</h5>
+                    </div>
+                    <p class="about-feature-card-desc">
+                        No hidden fees, subscriptions, or watermarks. Just a simple tool that helps you detect rice leaf
+                        diseases quickly and easily.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About Section End -->
+
+    <!-- Loading Spinner -->
+    <div id="loading-spinner"
+        style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(255,255,255,0.7); z-index:9999; align-items:center; justify-content:center;">
+        <div class="spinner-border text-success" style="width:3rem; height:3rem;" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <br>
+        <p class="text-success">Processing your image, please wait...</p>
+    </div>
+
+    <script src="../static/js/script.js"></script>
 </body>
 
 </html>
