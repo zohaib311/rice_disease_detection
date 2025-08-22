@@ -20,6 +20,7 @@ train_datagen = ImageDataGenerator(
 
 val_test_datagen = ImageDataGenerator(rescale=1./255)
 
+# Load train, validation, test datasets
 train_data = train_datagen.flow_from_directory(
     os.path.join(DATASET_DIR, 'train'),
     target_size=(IMG_HEIGHT, IMG_WIDTH),
@@ -42,7 +43,10 @@ test_data = val_test_datagen.flow_from_directory(
     shuffle=False
 )
 
-print("Class Labels:", train_data.class_indices)
+# Automatically detect number of classes
+num_classes = len(train_data.class_indices)
+print("Detected Classes:", train_data.class_indices)
+print(f"Number of classes: {num_classes}")
 
 # STEP 4: Model Building with MobileNetV2
 from tensorflow.keras.applications import MobileNetV2
@@ -63,12 +67,14 @@ model = models.Sequential([
     layers.GlobalAveragePooling2D(),
     layers.Dense(128, activation='relu'),
     layers.Dropout(0.5),
-    layers.Dense(3, activation='softmax')
+    layers.Dense(num_classes, activation='softmax')  # ✅ Dynamic number of classes
 ])
 
-model.compile(optimizer=Adam(learning_rate=0.0001),
-              loss='categorical_crossentropy',
-              metrics=['accuracy'])
+model.compile(
+    optimizer=Adam(learning_rate=0.0001),
+    loss='categorical_crossentropy',
+    metrics=['accuracy']
+)
 
 model.summary()
 

@@ -3,13 +3,22 @@ import shutil
 import random
 
 def split_data(source_dir, dest_dir, train_ratio=0.7, val_ratio=0.2):
+    # Ensure the destination folder exists
+    os.makedirs(dest_dir, exist_ok=True)
+
     for class_name in os.listdir(source_dir):
         class_path = os.path.join(source_dir, class_name)
-        if not os.path.isdir(class_path):
-            continue
 
-        images = os.listdir(class_path)
+        if not os.path.isdir(class_path):
+            continue  # Skip non-folder files
+
+        # List all image files (skip hidden files)
+        images = [img for img in os.listdir(class_path) if not img.startswith('.')]
         random.shuffle(images)
+
+        if len(images) == 0:
+            print(f"⚠️ No images found for class: {class_name}")
+            continue
 
         train_end = int(train_ratio * len(images))
         val_end = train_end + int(val_ratio * len(images))
@@ -25,7 +34,12 @@ def split_data(source_dir, dest_dir, train_ratio=0.7, val_ratio=0.2):
                 dst = os.path.join(dest_class_dir, img)
                 shutil.copyfile(src, dst)
 
-source = 'rice_leaf_diseases'
+        print(f"✅ {class_name}: {len(images)} images → "
+              f"{len(split_ranges[0])} train / {len(split_ranges[1])} val / {len(split_ranges[2])} test")
+
+# Paths
+source = 'rice_leaf_diseases'   # Folder with 4 subfolders (including Healthy leaf)
 destination = 'dataset'
 
 split_data(source, destination)
+print("🎯 Dataset splitting complete!")

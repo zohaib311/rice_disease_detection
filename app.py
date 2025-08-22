@@ -15,8 +15,10 @@ GATE_MODEL_PATH = 'model/rice_detector.h5'
 disease_model = load_model(DISEASE_MODEL_PATH)
 rice_gate_model = load_model(GATE_MODEL_PATH)
 
-# Class names (same order as training)
-CLASS_NAMES = ['Bacterial leaf blight', 'Brown spot', 'Leaf smut']
+# Dynamically load class names from dataset structure
+DATASET_DIR = "dataset/train"
+CLASS_NAMES = sorted(os.listdir(DATASET_DIR))
+print(f"Loaded Class Names: {CLASS_NAMES}")
 
 # Allowed file extensions
 ALLOWED_EXT = {'png', 'jpg', 'jpeg'}
@@ -85,7 +87,7 @@ def predict():
         flash("⚠️ This is not a rice plant image or disease not recognized.")
         return render_template('index.html', image_path=file_path)
 
-    # If passes both checks, show disease prediction
+    # If passes both checks, show prediction
     return render_template(
         'index.html',
         prediction=f"{predicted_class} ({max_prob*100:.2f}% confidence)",
