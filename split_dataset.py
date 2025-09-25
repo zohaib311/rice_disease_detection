@@ -3,7 +3,7 @@ import shutil
 import random
 
 def split_data(source_dir, dest_dir, train_ratio=0.7, val_ratio=0.2):
-    # Ensure the destination folder exists
+    # Ensure the destination folder exists 
     os.makedirs(dest_dir, exist_ok=True)
 
     for class_name in os.listdir(source_dir):

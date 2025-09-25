@@ -108,8 +108,28 @@ body {
     box-shadow: 0 8px 32px 0 rgba(40, 167, 69, 0.18);
 }
 
+.feature-icon img {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.feature-icon img:hover {
+    transform: scale(1.1);
+    transition: ease-in-out 0.25s;
+}
+
 .feature-icon svg {
     display: inline-block;
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.feature-icon svg:hover {
+    transform: scale(1.1);
+    transition: ease-in-out 0.25s;
 }
 
 .feature-title {
@@ -150,12 +170,11 @@ body {
     border: 1px solid rgb(218, 235, 255);
 }
 
-.about-feature-section .about-feature-card {
-    background: #f7fffa;
-    border-radius: 16px;
-    box-shadow: 0 4px 24px 0 rgba(40, 167, 69, 0.08);
-    border: 1px solid rgb(218, 235, 255);
-    transition: box-shadow 0.2s;
+.about-feature-section .about-main-card svg {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
 }
 
 .about-feature-section .about-feature-card {
@@ -164,6 +183,20 @@ body {
     box-shadow: 0 4px 24px 0 rgba(40, 167, 69, 0.08);
     border: 1px solid rgb(218, 235, 255);
     transition: box-shadow 0.2s;
+}
+
+.about-feature-section .about-feature-card img {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.about-feature-section .about-feature-card svg {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
 }
 
 .about-feature-section .about-feature-card:hover {
