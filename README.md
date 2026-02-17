@@ -152,3 +152,18 @@ http://127.0.0.1:5000/
 ```
 
 ---
+
+##### How to Delete old virtual environment (IMPORTANT)
+
+## Go to your project folder and delete:
+
+```
+venv
+```
+
+# Or Run
+
+```bash
+rmdir /s /q venv
+
+```
